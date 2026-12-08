@@ -23,3 +23,7 @@ Messaging and sign-in depend on Telegram Web and the device’s version of Morph
 ## Build from source
 
 Run `python3 build.py` with the Ubuntu Touch Click package builder (`click`) on `PATH`. The packages go to `dist/` by default. To build only one release, pass `16.04`, `20.04`, `24.04-1.x`, or `24.04-2.x`. For example, run `python3 build.py 16.04`.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
